@@ -5,7 +5,7 @@ It converts between metric and imperial units in real time.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Convert **meters ↔ feet**
 - Convert **liters ↔ gallons**
@@ -17,7 +17,7 @@ It converts between metric and imperial units in real time.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - HTML5
 - CSS3
@@ -25,7 +25,7 @@ It converts between metric and imperial units in real time.
 
 ---
 
-## 📸 How it works
+## How it works
 
 1. Enter a number in the input field
 2. Click **Convert**
@@ -34,7 +34,7 @@ It converts between metric and imperial units in real time.
 
 ---
 
-## 💡 Key Concepts Used
+## Key Concepts Used
 
 - DOM manipulation
 - Event listeners
